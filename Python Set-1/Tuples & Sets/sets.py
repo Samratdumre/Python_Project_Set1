@@ -1,0 +1,6 @@
+A = {1, 2, 3, 4}
+B = {3, 4, 5, 6}
+
+print(A.union (B)) #or a|b
+print(A.intersection (B)) #or a&b
+print(A - B)
